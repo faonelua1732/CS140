@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Signup</title>
+    <link rel="stylesheet" href="form.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+   <header>
+    <h1>Annual Meeting Signup</h1>
+    <p>Use this form to register for our 2026 annual meeting.</p>
+   </header> 
+   <main>
+    <form id="signup-form">
+        <label for="name">Full name:</label>
+        <input type="text" id="name" name="name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone">
+
+        <label for="age">Age (18-85):</label>
+        <input type="number" id="age" name="age" min="18" max="85">
+
+        <label for="date">Meeting date:</label>
+        <input type="date" id="date" name="date">
+
+        <fieldset>
+            <legend>How will you attend?</legend>
+
+            <label>
+                <input type="radio" name="attendance" value="In person">In person
+            </label>
+
+            <label>
+                <input type="radio" name="attendance" value="Online">Online
+            </label>
+        </fieldset>
+
+        <label for="country">Choose which state you represent:</label>
+        <select id="country" name="country">
+            <option value="">Choose one</option>
+            <option value="Pacific Islands">Pacific Islands</option>
+            <option value="United States">United States</option>
+            <option value="United Kingdom">United Kingdom</option>
+            <option value="Europe">Europe</option>
+        </select>
+
+        <label for="message">Anything else we should know?</label>
+        <textarea id="message" name="message"></textarea>
+
+        <label>
+            <input type="checkbox" id="agree" name="agree">
+            I agree to the meeting guidelines.
+        </label>
+
+        <button type="submit">Sign Up</button>
+    </form>
+
+    <p id="result" aria-live="polite"></p>
+
+   </main>
+   <footer>
+    <p>&copy; Faonelua Lose 2026</p>
+   </footer>
+</body>
+</html>
