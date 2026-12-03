@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get started</title>
+    <link rel="stylesheet" href="finalproject.css">
+    <script src="script.js" defer></script> 
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="paddles.html">My Paddles</a>
+            <a href="gearguide.html">Paddle Guide</a>
+            <a href="courtrules.html">Court and Rules</a>
+            <a class="current" href="join.html">Get Started</a>
+        </nav>
+    </header>
+    <main>
+        <section class="page-heading">
+            <h1>Curious about pickleball?</h1>
+            <p>
+                Starting something new can feel easier when you know what to bring and to practice. 
+                Pickleball Canada says basic equipment includes a paddle, a pickleball and a running show.
+                Its <a href="https://pickleballcanada.org/get-started/">
+                    getting-started page</a> also shares idea for learning the rules and court movement.
+            </p>
+        </section>
+
+        <ol>
+            <li><strong>Bring what you need.</strong>Wear comfortable shoes.</li>
+            <li><strong>Learn a little at a time.</strong>Start with serving and the court lines</li>
+            <li><strong>Have fun learning.</strong>Ask question and practice easy rallies..</li>
+        </ol>
+
+        <form id="interest-form">
+            <h2>What would you like to learn?</h2>
+            <label for="visitor-name">Your name</label>
+            <input id="visitor-name" name="visitor-name" type="text" required>
+
+            <label for="experience">Your experience</label>
+            <select id="experience" name="experience" required>
+                <option value="" selected disabled>Choose one</option>
+                <option>Brand new</option>
+                <option>I've played a little</option>
+                <option>I'm comfortable playing</option>
+            </select>
+
+            <label for="message">What would you like to practice?</label>
+            <textarea id="message" name="message" rows="4" 
+            placeholder="For example: serving or keeping score"></textarea>
+
+            <button class="button" type="submit"> Make my practice plan</button>
+            <p id="for-result" role="status" aria-live="polite"></p>
+        </form>
+    </main>
+     <footer>
+        <p>&copy; Faonelua Lose CS140 Final Project</p>
+    </footer>
+</body>
+</html>
