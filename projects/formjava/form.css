@@ -55,6 +55,17 @@ button {
     font-weight: bold;
 }
 
+.video-frame {
+    width:100%;
+    max-width: 700px;
+    aspect-ratio: 16/9;
+}
+
+.video-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
 footer {
     background-color: #dce6ef;
     padding: 12px;
