@@ -118,8 +118,10 @@ h1 {
 }
 
 .photo-card {
-  margin: 0;
-  padding: 12px;
+  width: 100%;
+  max-width: 560px;
+  margin: 20px auto;
+  padding: 10px;
   border: 1px solid #d8e1d9;
   border-radius: 10px;
   background-color: #fffdf7;
@@ -128,13 +130,8 @@ h1 {
 .photo-card img {
   display: block;
   width: 100%;
-  max-width: 350px;
-  justify-self: center;
   height: auto;
   margin: 0 auto;
-  padding: 12px;
-  background-color: #222;
-  object-fit: fill;
 }
 
 .photo-card figcaption {
